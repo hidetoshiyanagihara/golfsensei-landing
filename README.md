@@ -12,3 +12,6 @@
 
 ## AI CEO PROJECT
 - `ai-ceo-project/` … 管理画面「AI CEO COMMAND CENTER」（売上・利益・予算・AI社員・事業開発・商品・コンテンツ・経営会議）。始め方は [`ai-ceo-project/README.md`](ai-ceo-project/README.md)。Vercel の静的配信からは `.vercelignore` で除外
+
+## AI VIDEO FACTORY
+- `ai-video-factory/` … AI動画の企画・台本・映像/音声/字幕生成・FFmpeg編集・品質評価・承認・投稿準備・分析・収益管理（MVP）。始め方は [`ai-video-factory/README.md`](ai-video-factory/README.md)。Vercel の静的配信からは `.vercelignore` で除外
