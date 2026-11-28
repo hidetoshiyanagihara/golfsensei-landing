@@ -1,0 +1,39 @@
+# AI CEO PROJECT：note の下書きの図・見出し画像の副題を差し替える（代表者の指示で手動実行）。
+# 本文・タイトルは管理画面で直す。図は管理画面で直せないため、これを使う。中身は ai-ceo-project/scripts/note-figures.ts
+name: AI CEO note figures
+
+on:
+  workflow_dispatch:
+    inputs:
+      content_id:
+        description: "投稿の番号（note のもの）"
+        required: true
+      extra:
+        description: 'JSON：{"header_subtitle":"…","figures":[{"title":"…","points":["…"]}]}'
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  figures:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: ai-ceo-project/package-lock.json
+      - name: 準備
+        working-directory: ai-ceo-project
+        run: npm ci --no-audit --no-fund
+      - name: 図を差し替える
+        working-directory: ai-ceo-project
+        env:
+          CONTENT_ID: ${{ inputs.content_id }}
+          EXTRA: ${{ inputs.extra }}
+          TURSO_DATABASE_URL: ${{ secrets.TURSO_DATABASE_URL }}
+          TURSO_AUTH_TOKEN: ${{ secrets.TURSO_AUTH_TOKEN }}
+        run: npx tsx scripts/note-figures.ts
