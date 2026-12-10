@@ -67,5 +67,9 @@
       "line": "文面より先に、届くかを確かめる。これが気づきだ！"
     }
   ],
-  "results": {}
+  "results": {
+    "x": "error:X投稿 失敗 (403): <!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><meta name=\"robots\" content=\"noindex,nofollow\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><meta http-equiv=\"content-security-policy\" content=\"default-src &#39;none&#39;; script-src &#39;nonce-efpBf2sohJGf40XiDWzhZh&#39; &#39;unsafe-eval&#39; https://challenges.cloudflare.com; script-s",
+    "instagram": "ok:18042673103651322",
+    "youtube": "ok:BvmRxVKtqvw"
+  }
 }
